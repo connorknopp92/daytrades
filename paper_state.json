@@ -17,18 +17,18 @@
     },
     "ADA/USD": {
       "agent": {
-        "cash": -0.1108728918802484,
-        "sig": 1.0,
-        "strategy": "buy_and_hold",
-        "units": 362.09453539515175
+        "cash": 107.0754416969524,
+        "sig": -1.0,
+        "strategy": "sma_crossover",
+        "units": -361.34696010096894
       },
-      "agent_equity": 52.26972259838241,
+      "agent_equity": 53.48407404437769,
       "hold": {
         "cash": 0.0,
         "units": 341.29692832764505
       },
-      "hold_equity": 49.37201365187714,
-      "price": 0.14466
+      "hold_equity": 50.617747440273035,
+      "price": 0.14831
     },
     "AMZN": {
       "agent": {
@@ -57,8 +57,8 @@
         "cash": 0.0,
         "units": 7.668711656441718
       },
-      "hold_equity": 49.29447852760736,
-      "price": 6.428
+      "hold_equity": 49.23312883435583,
+      "price": 6.42
     },
     "BTC/USD": {
       "agent": {
@@ -67,13 +67,13 @@
         "strategy": "buy_and_hold",
         "units": 0.0008361949014103734
       },
-      "agent_equity": 49.49267214125236,
+      "agent_equity": 49.993594696942246,
       "hold": {
         "cash": 0.0,
         "units": 0.0008279822222281102
       },
-      "hold_equity": 49.05669641385996,
-      "price": 59248.49
+      "hold_equity": 49.55269916408571,
+      "price": 59847.54
     },
     "DOGE/USD": {
       "agent": {
@@ -82,13 +82,13 @@
         "strategy": "donchian_breakout",
         "units": -437.2691115836145
       },
-      "agent_equity": 48.05293446953703,
+      "agent_equity": 47.64627419576426,
       "hold": {
         "cash": 0.0,
         "units": 663.9224538573894
       },
-      "hold_equity": 37.471783295711056,
-      "price": 0.05644
+      "hold_equity": 38.08923117779843,
+      "price": 0.05737
     },
     "ETH/USD": {
       "agent": {
@@ -97,13 +97,13 @@
         "strategy": "sma_crossover",
         "units": -0.027399919558350683
       },
-      "agent_equity": 86.21911102260617,
+      "agent_equity": 85.98045772325295,
       "hold": {
         "cash": 0.0,
         "units": 0.03149388073897242
       },
-      "hold_equity": 51.79137193643275,
-      "price": 1644.49
+      "hold_equity": 52.0656836376692,
+      "price": 1653.2
     },
     "GOOGL": {
       "agent": {
@@ -132,8 +132,8 @@
         "cash": 0.0,
         "units": 6.792555359326179
       },
-      "hold_equity": 61.35715256079337,
-      "price": 9.033
+      "hold_equity": 62.35565819861432,
+      "price": 9.18
     },
     "LTC/USD": {
       "agent": {
@@ -147,8 +147,8 @@
         "cash": 0.0,
         "units": 1.1698642957416938
       },
-      "hold_equity": 51.21431913897987,
-      "price": 43.778
+      "hold_equity": 51.3020589611605,
+      "price": 43.853
     },
     "META": {
       "agent": {
@@ -217,13 +217,13 @@
         "strategy": "buy_and_hold",
         "units": 0.6815029948220707
       },
-      "agent_equity": 47.95025766939312,
+      "agent_equity": 48.52272018504365,
       "hold": {
         "cash": 0.0,
         "units": 0.6956037840845855
       },
-      "hold_equity": 48.99137451307736,
-      "price": 70.43
+      "hold_equity": 49.575681691708404,
+      "price": 71.27
     },
     "SPY": {
       "agent": {
@@ -262,13 +262,13 @@
         "strategy": "buy_and_hold",
         "units": 47.250047250047245
       },
-      "agent_equity": 44.25439425439425,
+      "agent_equity": 44.3063693063693,
       "hold": {
         "cash": 0.0,
         "units": 47.250047250047245
       },
-      "hold_equity": 44.25439425439425,
-      "price": 0.9366
+      "hold_equity": 44.3063693063693,
+      "price": 0.9377
     }
   },
   "created": "2026-06-27",
@@ -1057,10 +1057,15 @@
       "agent_total": 1001.8697670355132,
       "date": "2026-11-28",
       "hold_total": 912.3301153819875
+    },
+    {
+      "agent_total": 1003.5641650316979,
+      "date": "2026-11-29",
+      "hold_total": 916.6247895012891
     }
   ],
   "initial_capital": 900.0,
-  "last_run": "2026-11-28",
+  "last_run": "2026-11-29",
   "symbols": [
     "BTC/USD",
     "ETH/USD",
