@@ -7,13 +7,13 @@
         "strategy": "ts_momentum",
         "units": 0.17619282618605658
       },
-      "agent_equity": 60.93981193265485,
+      "agent_equity": 61.57234353342539,
       "hold": {
         "cash": 0.0,
         "units": 0.17619282618605658
       },
-      "hold_equity": 60.939811932654855,
-      "price": 345.8699951171875
+      "hold_equity": 61.572343533425396,
+      "price": 349.4599914550781
     },
     "ADA/USD": {
       "agent": {
@@ -22,13 +22,13 @@
         "strategy": "sma_crossover",
         "units": -361.34696010096894
       },
-      "agent_equity": 63.20069380149275,
+      "agent_equity": 60.47975119193245,
       "hold": {
         "cash": 0.0,
         "units": 341.29692832764505
       },
-      "hold_equity": 41.44027303754266,
-      "price": 0.12142
+      "hold_equity": 44.01023890784983,
+      "price": 0.12895
     },
     "AMZN": {
       "agent": {
@@ -42,23 +42,23 @@
         "cash": 0.0,
         "units": 0.2148781618264434
       },
-      "hold_equity": 54.690790666124926,
-      "price": 254.52000427246094
+      "hold_equity": 54.849798407456944,
+      "price": 255.25999450683594
     },
     "AVAX/USD": {
       "agent": {
-        "cash": -0.053812106880748445,
-        "sig": 1.0,
-        "strategy": "rsi_reversion",
-        "units": 9.910148596823129
+        "cash": 56.06073941766596,
+        "sig": 0.0,
+        "strategy": "bollinger_reversion",
+        "units": 0.0
       },
-      "agent_equity": 53.75829477386884,
+      "agent_equity": 56.06073941766596,
       "hold": {
         "cash": 0.0,
         "units": 7.668711656441718
       },
-      "hold_equity": 41.641104294478524,
-      "price": 5.43
+      "hold_equity": 43.466257668711656,
+      "price": 5.668
     },
     "BTC/USD": {
       "agent": {
@@ -72,8 +72,8 @@
         "cash": 0.0,
         "units": 0.0008279822222281102
       },
-      "hold_equity": 37.61450373146749,
-      "price": 45429.12
+      "hold_equity": 38.41051756009537,
+      "price": 46390.51
     },
     "DOGE/USD": {
       "agent": {
@@ -82,13 +82,13 @@
         "strategy": "donchian_breakout",
         "units": -437.2691115836145
       },
-      "agent_equity": 52.16763680953884,
+      "agent_equity": 51.301843968603286,
       "hold": {
         "cash": 0.0,
         "units": 663.9224538573894
       },
-      "hold_equity": 31.224273004913027,
-      "price": 0.04703
+      "hold_equity": 32.53883946355065,
+      "price": 0.04901
     },
     "ETH/USD": {
       "agent": {
@@ -97,13 +97,13 @@
         "strategy": "donchian_breakout",
         "units": -0.027399919558350683
       },
-      "agent_equity": 92.5547944220836,
+      "agent_equity": 92.07365183463898,
       "hold": {
         "cash": 0.0,
         "units": 0.03149388073897242
       },
-      "hold_equity": 44.50904189316016,
-      "price": 1413.26
+      "hold_equity": 45.06207443893651,
+      "price": 1430.82
     },
     "GOOGL": {
       "agent": {
@@ -112,13 +112,13 @@
         "strategy": "buy_and_hold",
         "units": 0.14959535114915598
       },
-      "agent_equity": 42.64301945579578,
+      "agent_equity": 42.996062293169636,
       "hold": {
         "cash": 0.0,
         "units": 0.1481964427788425
       },
-      "hold_equity": 42.293784975500195,
-      "price": 285.3900146484375
+      "hold_equity": 42.64352640961193,
+      "price": 287.75
     },
     "LINK/USD": {
       "agent": {
@@ -132,8 +132,8 @@
         "cash": 0.0,
         "units": 6.792555359326179
       },
-      "hold_equity": 51.33813340578726,
-      "price": 7.558
+      "hold_equity": 51.22945252003804,
+      "price": 7.542
     },
     "LTC/USD": {
       "agent": {
@@ -142,13 +142,13 @@
         "strategy": "sma_crossover",
         "units": -1.4798375518173446
       },
-      "agent_equity": 49.77926095474883,
+      "agent_equity": 48.25354843882514,
       "hold": {
         "cash": 0.0,
         "units": 1.1698642957416938
       },
-      "hold_equity": 39.39167056621431,
-      "price": 33.672
+      "hold_equity": 40.597800655124004,
+      "price": 34.703
     },
     "META": {
       "agent": {
@@ -157,28 +157,28 @@
         "strategy": "sma_timing",
         "units": 0.09155210692976089
       },
-      "agent_equity": 57.22831770769432,
+      "agent_equity": 59.50796181750708,
       "hold": {
         "cash": 0.0,
         "units": 0.09086778736937756
       },
-      "hold_equity": 56.85597566624546,
-      "price": 625.7000122070312
+      "hold_equity": 59.1185802440652,
+      "price": 650.5999755859375
     },
     "MSFT": {
       "agent": {
-        "cash": -0.06834011301445742,
-        "sig": 1.0,
-        "strategy": "buy_and_hold",
-        "units": 0.1402711644132968
+        "cash": 64.19148463047536,
+        "sig": 0.0,
+        "strategy": "bollinger_reversion",
+        "units": 0.0
       },
-      "agent_equity": 63.053683872969096,
+      "agent_equity": 64.19148463047536,
       "hold": {
         "cash": 0.0,
         "units": 0.13405903916227502
       },
-      "hold_equity": 60.326567623023756,
-      "price": 450.0
+      "hold_equity": 61.47545457052218,
+      "price": 458.57000732421875
     },
     "NVDA": {
       "agent": {
@@ -187,13 +187,13 @@
         "strategy": "buy_and_hold",
         "units": 0.2494185422598278
       },
-      "agent_equity": 34.56743894331862,
+      "agent_equity": 32.5870551088436,
       "hold": {
         "cash": 0.0,
         "units": 0.2596997886927562
       },
-      "hold_equity": 36.0489270344088,
-      "price": 138.80999755859375
+      "hold_equity": 33.986910078155624,
+      "price": 130.8699951171875
     },
     "QQQ": {
       "agent": {
@@ -202,13 +202,13 @@
         "strategy": "buy_and_hold",
         "units": 0.14096240940987192
       },
-      "agent_equity": 92.14615483455734,
+      "agent_equity": 90.70129013810616,
       "hold": {
         "cash": 0.0,
         "units": 0.07076940301447249
       },
-      "hold_equity": 46.31220312615545,
-      "price": 654.4099731445312
+      "hold_equity": 45.5868167452571,
+      "price": 644.1599731445312
     },
     "SOL/USD": {
       "agent": {
@@ -222,8 +222,8 @@
         "cash": 0.0,
         "units": 0.6956037840845855
       },
-      "hold_equity": 40.025041736227045,
-      "price": 57.54
+      "hold_equity": 42.5361713967724,
+      "price": 61.15
     },
     "SPY": {
       "agent": {
@@ -232,13 +232,13 @@
         "strategy": "buy_and_hold",
         "units": 0.06858804739407283
       },
-      "agent_equity": 49.93758671883556,
+      "agent_equity": 49.461585502469404,
       "hold": {
         "cash": 0.0,
         "units": 0.06858804739407283
       },
-      "hold_equity": 49.93758671883556,
-      "price": 728.0800170898438
+      "hold_equity": 49.461585502469404,
+      "price": 721.1400146484375
     },
     "TSLA": {
       "agent": {
@@ -247,13 +247,13 @@
         "strategy": "sma_crossover",
         "units": 0.12617539765605684
       },
-      "agent_equity": 51.72845733101051,
+      "agent_equity": 46.362217822721114,
       "hold": {
         "cash": 0.0,
         "units": 0.1316794425355944
       },
-      "hold_equity": 54.07416227353431,
-      "price": 410.6499938964844
+      "hold_equity": 48.47383574323699,
+      "price": 368.1199951171875
     },
     "XRP/USD": {
       "agent": {
@@ -262,13 +262,13 @@
         "strategy": "buy_and_hold",
         "units": 47.250047250047245
       },
-      "agent_equity": 34.71933471933472,
+      "agent_equity": 36.34946134946134,
       "hold": {
         "cash": 0.0,
         "units": 47.250047250047245
       },
-      "hold_equity": 34.71933471933472,
-      "price": 0.7348
+      "hold_equity": 36.34946134946134,
+      "price": 0.7693
     }
   },
   "created": "2026-06-27",
@@ -1092,10 +1092,15 @@
       "agent_total": 1008.6789154748415,
       "date": "2026-12-06",
       "hold_total": 823.3831864056085
+    },
+    {
+      "agent_total": 1002.1534262447827,
+      "date": "2026-12-08",
+      "hold_total": 831.3696651947406
     }
   ],
   "initial_capital": 900.0,
-  "last_run": "2026-12-06",
+  "last_run": "2026-12-08",
   "symbols": [
     "BTC/USD",
     "ETH/USD",
