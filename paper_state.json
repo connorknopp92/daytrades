@@ -17,18 +17,18 @@
     },
     "ADA/USD": {
       "agent": {
-        "cash": -0.06048623957111943,
-        "sig": 1.0,
-        "strategy": "buy_and_hold",
-        "units": 504.85134438796035
+        "cash": 134.78168796639204,
+        "sig": -1.0,
+        "strategy": "sma_crossover",
+        "units": -504.3990770066899
       },
-      "agent_equity": 67.60473944874721,
+      "agent_equity": 67.32335540751734,
       "hold": {
         "cash": 0.0,
         "units": 341.29692832764505
       },
-      "hold_equity": 45.74402730375427,
-      "price": 0.13403
+      "hold_equity": 45.64505119453925,
+      "price": 0.13374
     },
     "AMZN": {
       "agent": {
@@ -57,8 +57,8 @@
         "cash": 0.0,
         "units": 7.668711656441718
       },
-      "hold_equity": 46.99386503067485,
-      "price": 6.128
+      "hold_equity": 46.30368098159509,
+      "price": 6.038
     },
     "BTC/USD": {
       "agent": {
@@ -67,13 +67,13 @@
         "strategy": "buy_and_hold",
         "units": 0.0010970774816786426
       },
-      "agent_equity": 51.68847657963559,
+      "agent_equity": 51.26060539100611,
       "hold": {
         "cash": 0.0,
         "units": 0.0008279822222281102
       },
-      "hold_equity": 39.04763332045545,
-      "price": 47159.99
+      "hold_equity": 38.72471197396427,
+      "price": 46769.98
     },
     "DOGE/USD": {
       "agent": {
@@ -82,13 +82,13 @@
         "strategy": "donchian_breakout",
         "units": -437.2691115836145
       },
-      "agent_equity": 50.781493725818784,
+      "agent_equity": 51.01761904607393,
       "hold": {
         "cash": 0.0,
         "units": 663.9224538573894
       },
-      "hold_equity": 33.32890718364095,
-      "price": 0.0502
+      "hold_equity": 32.97038905855796,
+      "price": 0.04966
     },
     "ETH/USD": {
       "agent": {
@@ -97,13 +97,13 @@
         "strategy": "sma_crossover",
         "units": -0.027399919558350683
       },
-      "agent_equity": 88.5028943177947,
+      "agent_equity": 88.82840536214792,
       "hold": {
         "cash": 0.0,
         "units": 0.03149388073897242
       },
-      "hold_equity": 49.16635697683941,
-      "price": 1561.14
+      "hold_equity": 48.79220967366041,
+      "price": 1549.26
     },
     "GOOGL": {
       "agent": {
@@ -132,8 +132,8 @@
         "cash": 0.0,
         "units": 6.792555359326179
       },
-      "hold_equity": 54.027985328080426,
-      "price": 7.954
+      "hold_equity": 54.06874066023638,
+      "price": 7.96
     },
     "LTC/USD": {
       "agent": {
@@ -147,8 +147,8 @@
         "cash": 0.0,
         "units": 1.1698642957416938
       },
-      "hold_equity": 50.6059897051942,
-      "price": 43.258
+      "hold_equity": 51.86125409452503,
+      "price": 44.331
     },
     "META": {
       "agent": {
@@ -217,13 +217,13 @@
         "strategy": "buy_and_hold",
         "units": 0.8722045703481565
       },
-      "agent_equity": 52.43205442373721,
+      "agent_equity": 52.63266147491729,
       "hold": {
         "cash": 0.0,
         "units": 0.6956037840845855
       },
-      "hold_equity": 41.85447968836951,
-      "price": 60.17
+      "hold_equity": 42.01446855870896,
+      "price": 60.4
     },
     "SPY": {
       "agent": {
@@ -262,13 +262,13 @@
         "strategy": "buy_and_hold",
         "units": 49.26253258020175
       },
-      "agent_equity": 39.17628519957486,
+      "agent_equity": 38.72799615309503,
       "hold": {
         "cash": 0.0,
         "units": 47.250047250047245
       },
-      "hold_equity": 37.61103761103761,
-      "price": 0.796
+      "hold_equity": 37.18106218106218,
+      "price": 0.7869
     }
   },
   "created": "2026-06-27",
@@ -1157,10 +1157,15 @@
       "agent_total": 1023.6283200768788,
       "date": "2026-12-19",
       "hold_total": 868.252252182854
+    },
+    {
+      "agent_total": 1023.2330192163281,
+      "date": "2026-12-20",
+      "hold_total": 867.433538411657
     }
   ],
   "initial_capital": 900.0,
-  "last_run": "2026-12-19",
+  "last_run": "2026-12-20",
   "symbols": [
     "BTC/USD",
     "ETH/USD",
